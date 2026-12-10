@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poolwatch — autonomous Solana market agent</title>
+<meta name="description" content="Poolwatch scans Solana pools on CoinGecko data, investigates what moved and why, and publishes grounded briefings with risk flags. Read-only, autonomous, every number sourced.">
+<style>
+  :root{--bg:#0b0f14;--card:#121922;--card2:#0f151e;--line:#1e2a38;--text:#e8eef4;--muted:#93a5b5;--accent:#14f195;--accent2:#9945ff;--red:#ff5c5c;--amber:#ffb84d;--green:#2ee6a8}
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+  header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:22px}
+  h1{font-size:28px;letter-spacing:-.02em}
+  .tag{color:var(--muted);margin-top:2px}
+  .pill{display:inline-block;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--muted)}
+  .pill b{color:var(--accent);font-weight:600}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0 6px}
+  button{background:linear-gradient(135deg,var(--accent),#0ecf83);color:#04150c;border:0;border-radius:10px;padding:11px 18px;font-weight:700;font-size:15px;cursor:pointer}
+  button:disabled{opacity:.55;cursor:wait}
+  .ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+  input{flex:1;min-width:240px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px 14px;font-size:15px}
+  input:focus{outline:2px solid var(--accent2)}
+  h2{font-size:19px;margin:30px 0 12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+  .chead{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .chead img{width:38px;height:38px;border-radius:50%;background:var(--card2)}
+  .sym{font-weight:800;font-size:18px}
+  .name{color:var(--muted)}
+  .score{margin-left:auto;text-align:right}
+  .score b{font-size:20px;color:var(--accent)}
+  .score span{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .headline{margin:10px 0 4px;font-size:16.5px}
+  .meta{color:var(--muted);font-size:13.5px}
+  .meta a{color:var(--accent)}
+  ul{margin:10px 0 0 18px}
+  li{margin:3px 0}
+  .flags li{list-style:none;margin-left:-18px;padding:7px 10px;border-radius:8px;background:var(--card2);border-left:3px solid var(--muted)}
+  .flags li.high{border-left-color:var(--red)} .flags li.med{border-left-color:var(--amber)} .flags li.info{border-left-color:var(--accent2)}
+  .verdict{margin-top:12px;padding:10px 12px;border-radius:10px;font-weight:600}
+  .verdict.high{background:#2a1215;color:#ffb3b3}.verdict.med{background:#2a1e10;color:#ffd9a3}.verdict.low{background:#0d241b;color:#a7f3d0}
+  .log{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font:13.5px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);white-space:pre-wrap;word-break:break-word}
+  .log b{color:var(--accent);font-weight:600}
+  .err{background:#2a1215;color:#ffb3b3;border-radius:10px;padding:12px 14px;margin:12px 0;display:none}
+  footer{margin-top:44px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px}
+  footer a{color:var(--accent)}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid #04150c55;border-top-color:#04150c;border-radius:50%;animation:s .7s linear infinite;vertical-align:-2px;margin-right:7px}
+  @keyframes s{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">👁️</div>
+    <div>
+      <h1>Poolwatch</h1>
+      <div class="tag">An autonomous agent that watches Solana pools, investigates what moved and why, and publishes grounded briefings.</div>
+    </div>
+  </header>
+
+  <div class="bar">
+    <span class="pill">status: <b id="status">idle</b></span>
+    <span class="pill" id="runmeta">no run yet this session</span>
+    <span class="pill">read-only · never trades</span>
+  </div>
+
+  <div class="bar">
+    <button id="runBtn" onclick="runAgent(true)">▶ Run agent now</button>
+    <input id="addr" placeholder="…or ask about any Solana token address" spellcheck="false">
+    <button class="ghost" id="askBtn" onclick="ask()">Investigate</button>
+  </div>
+  <div class="err" id="err"></div>
+
+  <h2>Latest briefings</h2>
+  <div id="briefings"><div class="card meta">Loading the agent's latest run…</div></div>
+
+  <h2>Agent run log</h2>
+  <div class="log" id="log">—</div>
+
+  <footer>
+    Market data by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> (onchain API, Solana network).
+    Mint/freeze authority read directly from Solana RPC. Every number above comes from a live API/RPC call with its timestamp — Poolwatch never fabricates data and never places trades. Not financial advice.
+  </footer>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd = (n) => n == null ? 'unknown' : n >= 1e6 ? '$' + (n/1e6).toFixed(2) + 'M' : n >= 1e3 ? '$' + (n/1e3).toFixed(1) + 'k' : '$' + Number(n).toFixed(4);
+const when = (iso) => new Date(iso).toLocaleString(undefined, {hour12:false});
+
+function showErr(msg){ const e=$('err'); e.textContent=msg; e.style.display=msg?'block':'none'; }
+
+function briefingCard(b){
+  const t=b.token;
+  const flags=b.risk_flags.map(f=>`<li class="${f.level}">${f.level==='high'?'🔴':f.level==='med'?'🟠':'🔵'} ${esc(f.text)}</li>`).join('');
+  const ev=b.evidence.map(e=>`<li>${esc(e)}</li>`).join('');
+  return `<article class="card">
+    <div class="chead">
+      ${t.image?`<img src="${esc(t.image)}" alt="" onerror="this.remove()">`:''}
+      <div><span class="sym">${esc(t.symbol||t.name)}</span> <span class="name">${esc(t.name)}</span>
+      <div class="meta">price ${usd(t.price_usd)} · FDV ${usd(t.fdv_usd)} · 24h vol ${usd(t.volume_h24_usd)}</div></div>
+      ${b.anomaly_score!=null?`<div class="score"><b>${b.anomaly_score}</b><span>anomaly score</span></div>`:''}
+    </div>
+    <p class="headline">${esc(b.headline)}</p>
+    <div class="meta">published ${when(b.published_at)} · sources: ${b.sources.map(esc).join(' + ')} ·
+      <a href="https://solscan.io/token/${esc(t.address)}" target="_blank" rel="noopener">token on Solscan</a>${b.main_pool?` · <a href="https://solscan.io/account/${esc(b.main_pool.address)}" target="_blank" rel="noopener">main pool (${esc(b.main_pool.dex||'DEX')})</a>`:''}</div>
+    <ul>${ev}</ul>
+    ${flags?`<ul class="flags">${flags}</ul>`:''}
+    <div class="verdict ${b.verdict.level}">${esc(b.verdict.text)}</div>
+  </article>`;
+}
+
+async function runAgent(fresh){
+  const btn=$('runBtn'); btn.disabled=true; btn.innerHTML='<span class="spin"></span>Agent working…';
+  $('status').textContent='scanning'; showErr('');
+  try{
+    const r=await fetch('/api/briefings'+(fresh?'?fresh=1':''));
+    const d=await r.json();
+    if(!r.ok) throw new Error(d.error||('HTTP '+r.status));
+    $('briefings').innerHTML=d.briefings.length?d.briefings.map(briefingCard).join(''):'<div class="card meta">No anomalies passed the threshold this run. The agent stays quiet rather than inventing news.</div>';
+    $('log').innerHTML=d.log.map(l=>`<b>${esc(l.at.slice(11,19))}</b>  ${esc(l.msg)}`).join('\n');
+    $('runmeta').textContent=`last run ${when(d.run.finished_at)} · ${d.run.pools_scanned} pools scanned · ${d.run.anomalies_found} anomalies · ${d.run.briefings_published} briefings${d.cached?' · cached':''}`;
+    $('status').textContent='idle — next scheduled run in ≤30 min';
+  }catch(e){ showErr(e.message); $('status').textContent='error'; }
+  btn.disabled=false; btn.textContent='▶ Run agent now';
+}
+
+async function ask(){
+  const address=$('addr').value.trim();
+  if(!address) return showErr('Paste a Solana token address first.');
+  const btn=$('askBtn'); btn.disabled=true; btn.textContent='Investigating…'; showErr('');
+  try{
+    const r=await fetch('/api/investigate?address='+encodeURIComponent(address));
+    const d=await r.json();
+    if(!r.ok) throw new Error(d.error||('HTTP '+r.status));
+    $('briefings').innerHTML=briefingCard(d.briefing)+$('briefings').innerHTML;
+    window.scrollTo({top:0,behavior:'smooth'});
+  }catch(e){ showErr(e.message); }
+  btn.disabled=false; btn.textContent='Investigate';
+}
+
+$('addr').addEventListener('keydown',(e)=>{if(e.key==='Enter')ask();});
+runAgent(false).then(()=>{
+  const askAddr=new URLSearchParams(location.search).get('ask');
+  if(askAddr){ $('addr').value=askAddr; ask(); }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+name: Poolwatch agent (autonomous run)
+# The agent runs itself every 30 minutes and commits its briefings.
+# Requires one repository secret: COINGECKO_API_KEY
+# (Settings → Secrets and variables → Actions). Never commit the key.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run Poolwatch
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: node agent/run.mjs
+      - name: Commit briefings
+        run: |
+          git config user.name "poolwatch-agent"
+          git config user.email "poolwatch-agent@users.noreply.github.com"
+          git add data/briefings.json
+          git diff --cached --quiet || git commit -m "agent run: $(date -u +%FT%TZ)"
+          git push

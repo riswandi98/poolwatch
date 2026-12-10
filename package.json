@@ -1,0 +1,13 @@
+{
+  "name": "poolwatch",
+  "version": "1.0.0",
+  "description": "Autonomous Solana market-watch agent powered by the CoinGecko onchain API and Solana RPC. Scans pools, investigates anomalies, publishes grounded briefings.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "agent": "node agent/run.mjs"
+  }
+}
