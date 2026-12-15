@@ -1,88 +1,87 @@
 {
   "run": {
-    "started_at": "2026-12-14T10:07:10.299Z",
-    "finished_at": "2026-12-14T10:07:13.322Z",
-    "pools_scanned": 39,
-    "anomalies_found": 21,
+    "started_at": "2026-12-15T07:52:49.965Z",
+    "finished_at": "2026-12-15T07:52:54.058Z",
+    "pools_scanned": 36,
+    "anomalies_found": 27,
     "briefings_published": 5
   },
   "log": [
     {
-      "at": "2026-12-14T10:07:10.299Z",
+      "at": "2026-12-15T07:52:49.965Z",
       "msg": "Run started. Scanning Solana pools on CoinGecko (trending + new)."
     },
     {
-      "at": "2026-12-14T10:07:10.677Z",
-      "msg": "Scanned 39 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
+      "at": "2026-12-15T07:52:50.400Z",
+      "msg": "Scanned 36 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
     },
     {
-      "at": "2026-12-14T10:07:10.678Z",
-      "msg": "21 pools passed the anomaly threshold. Investigating top 5."
+      "at": "2026-12-15T07:52:50.400Z",
+      "msg": "27 pools passed the anomaly threshold. Investigating top 5."
     },
     {
-      "at": "2026-12-14T10:07:11.144Z",
-      "msg": "Investigated SI-01 (BgbZcbdb…): anomaly score 113, briefing published."
+      "at": "2026-12-15T07:52:51.350Z",
+      "msg": "Investigated BDOG (Ft6GmRyP…): anomaly score 103, briefing published."
     },
     {
-      "at": "2026-12-14T10:07:11.704Z",
-      "msg": "Investigated snowball (Gbu7JAKh…): anomaly score 90, briefing published."
+      "at": "2026-12-15T07:52:51.979Z",
+      "msg": "Investigated ORDYNALS (BTMoS9bQ…): anomaly score 94, briefing published."
     },
     {
-      "at": "2026-12-14T10:07:12.293Z",
-      "msg": "Investigated BCAT (BfYb7sdw…): anomaly score 73, briefing published."
+      "at": "2026-12-15T07:52:52.898Z",
+      "msg": "Investigated BEIGHTS (8RinAUyF…): anomaly score 70, briefing published."
     },
     {
-      "at": "2026-12-14T10:07:12.767Z",
-      "msg": "Investigated WEIGHTS (9vv3fTog…): anomaly score 70, briefing published."
+      "at": "2026-12-15T07:52:53.503Z",
+      "msg": "Investigated Chirin (HbWMp5pV…): anomaly score 68, briefing published."
     },
     {
-      "at": "2026-12-14T10:07:13.322Z",
-      "msg": "Investigated ORDILINK (5yRkPBvm…): anomaly score 70, briefing published."
+      "at": "2026-12-15T07:52:54.058Z",
+      "msg": "Investigated BROK (2eqFvLZT…): anomaly score 65, briefing published."
     },
     {
-      "at": "2026-12-14T10:07:13.322Z",
-      "msg": "Run finished in 3.0s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
+      "at": "2026-12-15T07:52:54.058Z",
+      "msg": "Run finished in 4.1s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
     }
   ],
   "briefings": [
     {
-      "id": "BgbZcbdb-1797242831144",
+      "id": "Ft6GmRyP-1797321171350",
       "token": {
-        "name": "AgenC SI-01",
-        "symbol": "SI-01",
-        "address": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
-        "image": "https://assets.geckoterminal.com/5503xnl8ewx2y2si01d1aole8uc8",
-        "price_usd": 0.0007594931646,
-        "fdv_usd": 755847.669958891,
-        "volume_h24_usd": 2380920.58281324,
-        "twitter": "SI_01_Meme",
+        "name": "ANONYMOUS DOG",
+        "symbol": "BDOG",
+        "address": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+        "image": "https://assets.geckoterminal.com/cjiq58xlpvotydpggid99xdei7or",
+        "price_usd": 0.0001202952126,
+        "fdv_usd": 120295.212575222,
+        "volume_h24_usd": 1620594.10702472,
+        "twitter": "Bitcoindog08",
         "websites": [
-          "https://si-01.live"
+          "https://etchy.fun/rune/Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH"
         ]
       },
-      "headline": "SI-01 flagged by trending scan: price moved -27.8% in 1h.",
-      "anomaly_score": 113,
+      "headline": "BDOG flagged by trending scan: price moved +32.9% in 1h.",
+      "anomaly_score": 103,
       "evidence": [
-        "price moved -27.8% in 1h",
-        "price moved +106.3% in 24h",
-        "24h volume is 40.0x the pool's liquidity",
-        "pool is only 10.3 hours old but already traded $2.38M in 24h",
-        "16507 buys vs 3814 sells in the last hour",
-        "liquidity $59.6k across top 2 pools",
-        "24h volume $2.38M",
-        "main pool 10.3 hours old on pumpswap",
-        "top wallet 3.8%, top 10 18.5%",
-        "sell share 35.4% of last 300 trades",
+        "price moved +32.9% in 1h",
+        "price moved +134.7% in 24h",
+        "24h volume is 50.6x the pool's liquidity",
+        "pool is only 16.6 hours old but already traded $1.57M in 24h",
+        "liquidity $32.0k across top 5 pools",
+        "24h volume $1.62M",
+        "main pool 16.6 hours old on pumpswap",
+        "top wallet 14.8%, top 10 35.2%",
+        "sell share 43.2% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "high",
-          "text": "Main pool is 10.3 hours old — most rug pulls happen in the first day."
+          "text": "Main pool is 16.6 hours old — most rug pulls happen in the first day."
         },
         {
           "level": "med",
-          "text": "Thin liquidity: $59.6k across top pools."
+          "text": "Thin liquidity: $32.0k across top pools."
         }
       ],
       "verdict": {
@@ -90,214 +89,221 @@
         "text": "Caution — the move is real, but so are the flags below. Size accordingly."
       },
       "main_pool": {
-        "address": "4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf",
+        "address": "37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B",
         "dex": "pumpswap",
-        "created_at": "2026-12-13T23:46:37Z"
+        "created_at": "2026-12-14T15:19:17Z"
       },
-      "published_at": "2026-12-14T10:07:11.144Z",
+      "published_at": "2026-12-15T07:52:51.350Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "Gbu7JAKh-1797242831704",
+      "id": "BTMoS9bQ-1797321171979",
       "token": {
-        "name": "snowball",
-        "symbol": "snowball",
-        "address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
-        "image": "https://coin-images.coingecko.com/coins/images/71185/large/oxkdskcvb83l2uwjq9wx3zn8scua.?1766221546",
-        "price_usd": 0.0007338115631,
-        "fdv_usd": 689742.036260709,
-        "volume_h24_usd": 953658.902369327,
-        "twitter": null,
+        "name": "ordynals",
+        "symbol": "ORDYNALS",
+        "address": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
+        "image": "https://assets.geckoterminal.com/htgasyluennq727mnpipyycf9nxd",
+        "price_usd": 0.0001167495183,
+        "fdv_usd": 116749.518313041,
+        "volume_h24_usd": 1957126.00648024,
+        "twitter": "ordynals",
         "websites": [
-          "https://x.com/i/communities/2001678386968564186"
+          "https://ordynals.xyz"
         ]
       },
-      "headline": "snowball flagged by trending scan: price moved +54.5% in 1h.",
-      "anomaly_score": 90,
+      "headline": "ORDYNALS flagged by trending scan: price moved +23.7% in 1h.",
+      "anomaly_score": 94,
       "evidence": [
-        "price moved +54.5% in 1h",
-        "price moved +1549.0% in 24h",
-        "24h volume is 6.9x the pool's liquidity",
-        "liquidity $139.9k across top 5 pools",
-        "24h volume $953.7k",
-        "main pool 360 days old on pumpswap",
-        "top wallet 25.9%, top 10 54.7%",
-        "sell share 49.5% of last 300 trades",
+        "price moved +23.7% in 1h",
+        "price moved +366.2% in 24h",
+        "24h volume is 65.5x the pool's liquidity",
+        "pool is only 18.5 hours old but already traded $1.44M in 24h",
+        "liquidity $25.7k across top 5 pools",
+        "24h volume $1.96M",
+        "main pool 18.5 hours old on meteora-damm-v2",
+        "top wallet 10.0%, top 10 30.2%",
+        "sell share 41.5% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
-      "risk_flags": [],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 18.5 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "med",
+          "text": "Thin liquidity: $25.7k across top pools."
+        }
+      ],
       "verdict": {
-        "level": "low",
-        "text": "No major structural flags found in this pass. Price can still fall — this is data, not advice."
+        "level": "med",
+        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
       },
       "main_pool": {
-        "address": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
-        "dex": "pumpswap",
-        "created_at": "2025-12-18T17:58:34Z"
+        "address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
+        "dex": "meteora-damm-v2",
+        "created_at": "2026-12-14T13:24:28Z"
       },
-      "published_at": "2026-12-14T10:07:11.704Z",
+      "published_at": "2026-12-15T07:52:51.979Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "BfYb7sdw-1797242832293",
+      "id": "8RinAUyF-1797321172898",
       "token": {
-        "name": "Bitcoin Cat",
-        "symbol": "BCAT",
-        "address": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH",
-        "image": "https://assets.geckoterminal.com/hsgryc6uimagm589eaxoos0k05ed",
-        "price_usd": 0.0001803435887,
-        "fdv_usd": 172250.538188784,
-        "volume_h24_usd": 488860.048247589,
-        "twitter": "orenjiweb3/status/2131411854010593360",
+        "name": "weights.btc",
+        "symbol": "BEIGHTS",
+        "address": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+        "image": "https://assets.geckoterminal.com/d1nkltrl9vmtker3jwr6t5qdn1oa",
+        "price_usd": 0.001511280262,
+        "fdv_usd": 1498733.93516677,
+        "volume_h24_usd": 1521783.9391693,
+        "twitter": "WeightsDotBTC",
         "websites": [
-          "https://bitcoin.org/en"
+          "https://www.weightsdotbtc.lol"
         ]
       },
-      "headline": "BCAT flagged by trending scan: price moved -22.6% in 1h.",
-      "anomaly_score": 73,
+      "headline": "BEIGHTS flagged by trending scan: price moved +998.5% in 24h.",
+      "anomaly_score": 70,
       "evidence": [
-        "price moved -22.6% in 1h",
-        "price moved +1250.7% in 24h",
-        "24h volume is 12.7x the pool's liquidity",
-        "liquidity $43.0k across top 5 pools",
-        "24h volume $488.9k",
+        "price moved +998.5% in 24h",
+        "24h volume is 18.6x the pool's liquidity",
+        "pool is only 15.0 hours old but already traded $1.52M in 24h",
+        "liquidity $81.6k across top 2 pools",
+        "24h volume $1.52M",
+        "main pool 15.0 hours old on pumpswap",
+        "top wallet 2.9%, top 10 14.1%",
+        "sell share 11.2% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 15.0 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "med",
+          "text": "Thin liquidity: $81.6k across top pools."
+        }
+      ],
+      "verdict": {
+        "level": "med",
+        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
+      },
+      "main_pool": {
+        "address": "6g2xFqrfHWJ8rXRG6vDhUey6vSzZryPuLELzZfDc2CHa",
+        "dex": "pumpswap",
+        "created_at": "2026-12-14T16:54:52Z"
+      },
+      "published_at": "2026-12-15T07:52:52.898Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "HbWMp5pV-1797321173503",
+      "token": {
+        "name": "Chirin the Goat",
+        "symbol": "Chirin",
+        "address": "HbWMp5pVXASP36juDraQPv1bmo2hn55ANvSASMxLpump",
+        "image": "https://assets.geckoterminal.com/8yf7m69ff27perkb9un27fqpi6x2",
+        "price_usd": 0.000005708177087,
+        "fdv_usd": 5708.1770865482,
+        "volume_h24_usd": null,
+        "twitter": "guhhhonchain/status/2132745222463312132",
+        "websites": [
+          "https://www.tiktok.com/@light.man726/video/7717097832934624526"
+        ]
+      },
+      "headline": "Chirin flagged by new-pool scan: price moved +96.8% in 1h.",
+      "anomaly_score": 68,
+      "evidence": [
+        "price moved +96.8% in 1h",
+        "24h volume is 3.2x the pool's liquidity",
+        "215 buys vs 94 sells in the last hour",
+        "liquidity $3.1k across top 1 pools",
+        "main pool 1 min old on pump-fun",
+        "sell share 45.3% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 1 min old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "high",
+          "text": "Only $3.1k of liquidity across top pools — exits can crash the price."
+        },
+        {
+          "level": "info",
+          "text": "CoinGecko has no holder breakdown for this token yet — concentration unknown, not safe."
+        }
+      ],
+      "verdict": {
+        "level": "high",
+        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
+      },
+      "main_pool": {
+        "address": "A94MmtA4UfjwUB4mnbVakS73AEF2ZEbg94fGhzam1gAH",
+        "dex": "pump-fun",
+        "created_at": "2026-12-15T07:52:06Z"
+      },
+      "published_at": "2026-12-15T07:52:53.503Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "2eqFvLZT-1797321174058",
+      "token": {
+        "name": "Brok",
+        "symbol": "BROK",
+        "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+        "image": "https://assets.geckoterminal.com/1un1p70gbxi7mhjjnc4bl54q19v3",
+        "price_usd": 0.00136097615,
+        "fdv_usd": 1323132.92839066,
+        "volume_h24_usd": 2163836.44520646,
+        "twitter": "tetsuoai/status/2131659108952703337",
+        "websites": [
+          "https://pump.fun"
+        ]
+      },
+      "headline": "BROK flagged by trending scan: price moved +41.6% in 1h.",
+      "anomaly_score": 65,
+      "evidence": [
+        "price moved +41.6% in 1h",
+        "24h volume is 9.3x the pool's liquidity",
+        "liquidity $199.7k across top 5 pools",
+        "24h volume $2.16M",
         "main pool 2 days old on pumpswap",
-        "top wallet 11.5%, top 10 28.7%",
-        "sell share 55.0% of last 300 trades",
+        "top wallet 5.3%, top 10 23.2%",
+        "sell share 46.7% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "med",
           "text": "Main pool is 2 days old — still a young market."
-        },
-        {
-          "level": "med",
-          "text": "Thin liquidity: $43.0k across top pools."
         }
       ],
       "verdict": {
-        "level": "med",
-        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
+        "level": "low",
+        "text": "No major structural flags found in this pass. Price can still fall — this is data, not advice."
       },
       "main_pool": {
-        "address": "D7CrHftnEq3JtXpjYy3LecWYaDp514vEEH7NUUnpxay9",
+        "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
         "dex": "pumpswap",
-        "created_at": "2026-12-11T16:08:29Z"
+        "created_at": "2026-12-12T08:11:11Z"
       },
-      "published_at": "2026-12-14T10:07:12.293Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "9vv3fTog-1797242832767",
-      "token": {
-        "name": "weights.sol",
-        "symbol": "WEIGHTS",
-        "address": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-        "image": "https://assets.geckoterminal.com/7cwzihxzq05a6lcsq9dltkw9zz4y",
-        "price_usd": 0.0003909397624,
-        "fdv_usd": 383752.019661073,
-        "volume_h24_usd": 3589995.31158422,
-        "twitter": "nubsvault/status/2132048625702474105",
-        "websites": [
-          "https://weights.sol.site"
-        ]
-      },
-      "headline": "WEIGHTS flagged by trending scan: price moved +1690.3% in 24h.",
-      "anomaly_score": 70,
-      "evidence": [
-        "price moved +1690.3% in 24h",
-        "24h volume is 64.8x the pool's liquidity",
-        "pool is only 7.0 hours old but already traded $2.98M in 24h",
-        "liquidity $86.2k across top 5 pools",
-        "24h volume $3.59M",
-        "main pool 7.0 hours old on pumpswap",
-        "top wallet 6.1%, top 10 25.6%",
-        "sell share 40.8% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [
-        {
-          "level": "high",
-          "text": "Main pool is 7.0 hours old — most rug pulls happen in the first day."
-        },
-        {
-          "level": "med",
-          "text": "Thin liquidity: $86.2k across top pools."
-        }
-      ],
-      "verdict": {
-        "level": "med",
-        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
-      },
-      "main_pool": {
-        "address": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs",
-        "dex": "pumpswap",
-        "created_at": "2026-12-14T03:06:36Z"
-      },
-      "published_at": "2026-12-14T10:07:12.767Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "5yRkPBvm-1797242833322",
-      "token": {
-        "name": "OrdiLink",
-        "symbol": "ORDILINK",
-        "address": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-        "image": "https://assets.geckoterminal.com/7zzq0ximnbj8ibhcluz888m93lv2",
-        "price_usd": 0.0002690428631,
-        "fdv_usd": 252889.458848822,
-        "volume_h24_usd": 3112135.40152068,
-        "twitter": "OrdiLinkTrade",
-        "websites": [
-          "https://ordilink.trade"
-        ]
-      },
-      "headline": "ORDILINK flagged by trending scan: price moved +447.5% in 24h.",
-      "anomaly_score": 70,
-      "evidence": [
-        "price moved +447.5% in 24h",
-        "24h volume is 49.7x the pool's liquidity",
-        "pool is only 17.4 hours old but already traded $2.38M in 24h",
-        "liquidity $56.9k across top 5 pools",
-        "24h volume $3.11M",
-        "main pool 17.4 hours old on pumpswap",
-        "top wallet 9.9%, top 10 25.4%",
-        "sell share 48.7% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [
-        {
-          "level": "high",
-          "text": "Main pool is 17.4 hours old — most rug pulls happen in the first day."
-        },
-        {
-          "level": "med",
-          "text": "Thin liquidity: $56.9k across top pools."
-        }
-      ],
-      "verdict": {
-        "level": "med",
-        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
-      },
-      "main_pool": {
-        "address": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
-        "dex": "pumpswap",
-        "created_at": "2026-12-13T16:40:45Z"
-      },
-      "published_at": "2026-12-14T10:07:13.322Z",
+      "published_at": "2026-12-15T07:52:54.058Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
@@ -305,6 +311,13 @@
     }
   ],
   "history": [
+    {
+      "started_at": "2026-12-15T07:52:49.965Z",
+      "finished_at": "2026-12-15T07:52:54.058Z",
+      "pools_scanned": 36,
+      "anomalies_found": 27,
+      "briefings_published": 5
+    },
     {
       "started_at": "2026-12-14T10:07:10.299Z",
       "finished_at": "2026-12-14T10:07:13.322Z",
