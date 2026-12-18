@@ -1,139 +1,86 @@
 {
   "run": {
-    "started_at": "2026-12-18T16:36:55.749Z",
-    "finished_at": "2026-12-18T16:37:01.239Z",
-    "pools_scanned": 38,
-    "anomalies_found": 20,
+    "started_at": "2026-12-18T20:56:18.708Z",
+    "finished_at": "2026-12-18T20:56:22.955Z",
+    "pools_scanned": 40,
+    "anomalies_found": 27,
     "briefings_published": 5
   },
   "log": [
     {
-      "at": "2026-12-18T16:36:55.749Z",
+      "at": "2026-12-18T20:56:18.708Z",
       "msg": "Run started. Scanning Solana pools on CoinGecko (trending + new)."
     },
     {
-      "at": "2026-12-18T16:36:56.183Z",
-      "msg": "Scanned 38 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
+      "at": "2026-12-18T20:56:19.112Z",
+      "msg": "Scanned 40 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
     },
     {
-      "at": "2026-12-18T16:36:56.183Z",
-      "msg": "20 pools passed the anomaly threshold. Investigating top 5."
+      "at": "2026-12-18T20:56:19.112Z",
+      "msg": "27 pools passed the anomaly threshold. Investigating top 5."
     },
     {
-      "at": "2026-12-18T16:36:57.226Z",
-      "msg": "Investigated HI (4UkFd1m1…): anomaly score 80, briefing published."
+      "at": "2026-12-18T20:56:20.107Z",
+      "msg": "Investigated pixel (7yV9JzdV…): anomaly score 74, briefing published."
     },
     {
-      "at": "2026-12-18T16:36:57.838Z",
-      "msg": "Investigated pixel (7yV9JzdV…): anomaly score 70, briefing published."
+      "at": "2026-12-18T20:56:20.812Z",
+      "msg": "Investigated CatFi (5AKD6Aqo…): anomaly score 73, briefing published."
     },
     {
-      "at": "2026-12-18T16:36:58.840Z",
-      "msg": "Investigated SAKURA (EWiVNxCq…): anomaly score 65, briefing published."
+      "at": "2026-12-18T20:56:21.221Z",
+      "msg": "Investigated MIRACLE (B3Asd3bV…): anomaly score 65, briefing published."
     },
     {
-      "at": "2026-12-18T16:37:00.187Z",
-      "msg": "Investigated CatFi (5AKD6Aqo…): anomaly score 50, briefing published."
-    },
-    {
-      "at": "2026-12-18T16:37:01.239Z",
+      "at": "2026-12-18T20:56:22.006Z",
       "msg": "Investigated Ollie (Az8u8yBp…): anomaly score 45, briefing published."
     },
     {
-      "at": "2026-12-18T16:37:01.239Z",
-      "msg": "Run finished in 5.5s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
+      "at": "2026-12-18T20:56:22.955Z",
+      "msg": "Investigated katakana (AtVSWHZK…): anomaly score 45, briefing published."
+    },
+    {
+      "at": "2026-12-18T20:56:22.955Z",
+      "msg": "Run finished in 4.2s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
     }
   ],
   "briefings": [
     {
-      "id": "4UkFd1m1-1797611817226",
-      "token": {
-        "name": "Helium Inu",
-        "symbol": "HI",
-        "address": "4UkFd1m1LvoYzAd2uie54oVVDE5KWsLHgvmqaNWPpump",
-        "image": null,
-        "price_usd": 0.000009169883097,
-        "fdv_usd": null,
-        "volume_h24_usd": null,
-        "twitter": "sundarpichai/status/2133963945392394280",
-        "websites": []
-      },
-      "headline": "HI flagged by new-pool scan: price moved +188.1% in 1h.",
-      "anomaly_score": 80,
-      "evidence": [
-        "price moved +188.1% in 1h",
-        "price moved +188.1% in 24h",
-        "187 buys vs 24 sells in the last hour",
-        "liquidity $3.0k across top 1 pools",
-        "main pool 1 min old on pump-fun",
-        "sell share 38.7% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [
-        {
-          "level": "high",
-          "text": "Main pool is 1 min old — most rug pulls happen in the first day."
-        },
-        {
-          "level": "high",
-          "text": "Only $3.0k of liquidity across top pools — exits can crash the price."
-        },
-        {
-          "level": "info",
-          "text": "CoinGecko has no holder breakdown for this token yet — concentration unknown, not safe."
-        }
-      ],
-      "verdict": {
-        "level": "high",
-        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
-      },
-      "main_pool": {
-        "address": "5BN6Ewskbp1UAHxfZNu18BBd6bb9dEoaTZguNVFG9oZf",
-        "dex": "pump-fun",
-        "created_at": "2026-12-18T16:36:26Z"
-      },
-      "published_at": "2026-12-18T16:36:57.226Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "7yV9JzdV-1797611817838",
+      "id": "7yV9JzdV-1797627380107",
       "token": {
         "name": "像素谷",
         "symbol": "pixel",
         "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
         "image": "https://assets.geckoterminal.com/3y0ox1pm632hisfzqi08qu41spou",
-        "price_usd": 0.000302291475,
-        "fdv_usd": 288366.835590549,
-        "volume_h24_usd": 1549098.48026182,
+        "price_usd": 0.0001897849504,
+        "fdv_usd": 181042.768704346,
+        "volume_h24_usd": 1618371.21515012,
         "twitter": "Cayden970207/status/2132164349829738788",
         "websites": [
           "https://github.com/cayden970207/nb3-pixel-character-craft"
         ]
       },
-      "headline": "pixel flagged by trending scan: price moved +1238.5% in 24h.",
-      "anomaly_score": 70,
+      "headline": "pixel flagged by trending scan: price moved -24.3% in 1h.",
+      "anomaly_score": 74,
       "evidence": [
-        "price moved +1238.5% in 24h",
-        "24h volume is 36.9x the pool's liquidity",
-        "pool is only 21.9 hours old but already traded $1.36M in 24h",
-        "liquidity $53.9k across top 5 pools",
-        "24h volume $1.55M",
-        "main pool 21.9 hours old on pumpswap",
-        "top wallet 6.6%, top 10 23.4%",
-        "sell share 53.2% of last 300 trades",
+        "price moved -24.3% in 1h",
+        "price moved +1101.8% in 24h",
+        "24h volume is 48.3x the pool's liquidity",
+        "liquidity $42.6k across top 5 pools",
+        "24h volume $1.62M",
+        "main pool 26.2 hours old on pumpswap",
+        "top wallet 7.7%, top 10 25.0%",
+        "sell share 51.7% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
-          "level": "high",
-          "text": "Main pool is 21.9 hours old — most rug pulls happen in the first day."
+          "level": "med",
+          "text": "Main pool is 26.2 hours old — still a young market."
         },
         {
           "level": "med",
-          "text": "Thin liquidity: $53.9k across top pools."
+          "text": "Thin liquidity: $42.6k across top pools."
         }
       ],
       "verdict": {
@@ -145,85 +92,42 @@
         "dex": "pumpswap",
         "created_at": "2026-12-17T18:42:30Z"
       },
-      "published_at": "2026-12-18T16:36:57.838Z",
+      "published_at": "2026-12-18T20:56:20.107Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "EWiVNxCq-1797611818840",
-      "token": {
-        "name": "Sakura",
-        "symbol": "SAKURA",
-        "address": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-        "image": "https://coin-images.coingecko.com/coins/images/102173625/large/fe3ly0hvmzdkqv9xjlv4yqp5lbet.?1780540108",
-        "price_usd": 0.0007820675736,
-        "fdv_usd": 781908.588041361,
-        "volume_h24_usd": 3192002.88272538,
-        "twitter": "sakuramanga_",
-        "websites": [
-          "https://sakuraonseeker.com"
-        ]
-      },
-      "headline": "SAKURA flagged by trending scan: price moved +343.3% in 24h.",
-      "anomaly_score": 65,
-      "evidence": [
-        "price moved +343.3% in 24h",
-        "24h volume is 26.3x the pool's liquidity",
-        "970 buys vs 434 sells in the last hour",
-        "liquidity $162.8k across top 5 pools",
-        "24h volume $3.19M",
-        "main pool 301 days old on pumpswap",
-        "top wallet 10.0%, top 10 31.7%",
-        "sell share 39.9% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [],
-      "verdict": {
-        "level": "low",
-        "text": "No major structural flags found in this pass. Price can still fall — this is data, not advice."
-      },
-      "main_pool": {
-        "address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
-        "dex": "pumpswap",
-        "created_at": "2026-02-19T22:41:59Z"
-      },
-      "published_at": "2026-12-18T16:36:58.840Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "5AKD6Aqo-1797611820187",
+      "id": "5AKD6Aqo-1797627380812",
       "token": {
         "name": "CatFi",
         "symbol": "CatFi",
         "address": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
         "image": "https://assets.geckoterminal.com/tuwxr0pkn5s3shfzxbr7e83shys4",
-        "price_usd": 0.0001594814992,
-        "fdv_usd": 159285.420098671,
-        "volume_h24_usd": 2259804.08856264,
+        "price_usd": 0.0001027296436,
+        "fdv_usd": 102603.339662089,
+        "volume_h24_usd": 2419178.58698514,
         "twitter": "CatFi_Official",
         "websites": []
       },
-      "headline": "CatFi flagged by trending scan: price moved +6802.9% in 24h.",
-      "anomaly_score": 50,
+      "headline": "CatFi flagged by trending scan: price moved -23.3% in 1h.",
+      "anomaly_score": 73,
       "evidence": [
-        "price moved +6802.9% in 24h",
-        "24h volume is 53.7x the pool's liquidity",
-        "liquidity $48.2k across top 5 pools",
-        "24h volume $2.26M",
+        "price moved -23.3% in 1h",
+        "price moved +4117.0% in 24h",
+        "24h volume is 72.0x the pool's liquidity",
+        "liquidity $38.1k across top 5 pools",
+        "24h volume $2.42M",
         "main pool 685 days old on raydium",
-        "top wallet 10.2%, top 10 32.1%",
-        "sell share 57.1% of last 300 trades",
+        "top wallet 12.0%, top 10 33.9%",
+        "sell share 55.8% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "med",
-          "text": "Thin liquidity: $48.2k across top pools."
+          "text": "Thin liquidity: $38.1k across top pools."
         }
       ],
       "verdict": {
@@ -235,45 +139,97 @@
         "dex": "raydium",
         "created_at": "2025-02-01T05:21:31Z"
       },
-      "published_at": "2026-12-18T16:37:00.187Z",
+      "published_at": "2026-12-18T20:56:20.812Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "Az8u8yBp-1797611821239",
+      "id": "B3Asd3bV-1797627381221",
       "token": {
-        "name": "Ollie",
-        "symbol": "Ollie",
-        "address": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
-        "image": "https://assets.geckoterminal.com/pr5oucrf9y6ew6i1czhac8tu9ket",
-        "price_usd": 0.00003165237121,
-        "fdv_usd": 30937.5453279673,
-        "volume_h24_usd": 2261611.87682692,
-        "twitter": "TurboJuggs/status/2133708051647529391",
+        "name": "A MIRACLE",
+        "symbol": "MIRACLE",
+        "address": "B3Asd3bVSY7EeMRMgQ6YxE4x4waD4rjb8mGB1asrpump",
+        "image": "https://assets.geckoterminal.com/qhc80ta1115f19v61h6otubhuakn",
+        "price_usd": 0.00000500230264,
+        "fdv_usd": 10004.6052791187,
+        "volume_h24_usd": null,
+        "twitter": null,
         "websites": []
       },
-      "headline": "Ollie flagged by trending scan: 24h volume is 160.0x the pool's liquidity.",
-      "anomaly_score": 45,
+      "headline": "MIRACLE flagged by new-pool scan: price moved +259.9% in 1h.",
+      "anomaly_score": 65,
       "evidence": [
-        "24h volume is 160.0x the pool's liquidity",
-        "pool is only 17.0 hours old but already traded $2.02M in 24h",
-        "liquidity $14.7k across top 5 pools",
-        "24h volume $2.26M",
-        "main pool 17.0 hours old on pumpswap",
-        "top wallet 22.7%, top 10 43.2%",
-        "sell share 49.4% of last 300 trades",
+        "price moved +259.9% in 1h",
+        "price moved +259.9% in 24h",
+        "liquidity $2.9k across top 1 pools",
+        "main pool 1 min old on pump-fun",
+        "sell share 50.0% of last 39 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "high",
-          "text": "Main pool is 17.0 hours old — most rug pulls happen in the first day."
+          "text": "Main pool is 1 min old — most rug pulls happen in the first day."
         },
         {
           "level": "high",
-          "text": "Only $14.7k of liquidity across top pools — exits can crash the price."
+          "text": "Only $2.9k of liquidity across top pools — exits can crash the price."
+        },
+        {
+          "level": "info",
+          "text": "CoinGecko has no holder breakdown for this token yet — concentration unknown, not safe."
+        }
+      ],
+      "verdict": {
+        "level": "high",
+        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
+      },
+      "main_pool": {
+        "address": "8DWD7msPzJr1RdYc99FSAmBAirrxsvR2pgo436cpuDiB",
+        "dex": "pump-fun",
+        "created_at": "2026-12-18T20:55:32Z"
+      },
+      "published_at": "2026-12-18T20:56:21.221Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "Az8u8yBp-1797627382006",
+      "token": {
+        "name": "Ollie",
+        "symbol": "Ollie",
+        "address": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
+        "image": "https://assets.geckoterminal.com/pr5oucrf9y6ew6i1czhac8tu9ket",
+        "price_usd": 0.00001818077347,
+        "fdv_usd": 17770.1853531238,
+        "volume_h24_usd": 2278173.12634466,
+        "twitter": "TurboJuggs/status/2133708051647529391",
+        "websites": []
+      },
+      "headline": "Ollie flagged by trending scan: 24h volume is 219.2x the pool's liquidity.",
+      "anomaly_score": 45,
+      "evidence": [
+        "24h volume is 219.2x the pool's liquidity",
+        "pool is only 21.3 hours old but already traded $2.04M in 24h",
+        "liquidity $11.4k across top 5 pools",
+        "24h volume $2.28M",
+        "main pool 21.3 hours old on pumpswap",
+        "top wallet 27.7%, top 10 49.3%",
+        "sell share 55.4% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 21.3 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "high",
+          "text": "Only $11.4k of liquidity across top pools — exits can crash the price."
         }
       ],
       "verdict": {
@@ -285,7 +241,59 @@
         "dex": "pumpswap",
         "created_at": "2026-12-17T23:37:29Z"
       },
-      "published_at": "2026-12-18T16:37:01.239Z",
+      "published_at": "2026-12-18T20:56:22.006Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "AtVSWHZK-1797627382955",
+      "token": {
+        "name": "Air Katakana",
+        "symbol": "katakana",
+        "address": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
+        "image": "https://assets.geckoterminal.com/e6m2kc7gvqkox2w5axvr2q3a2x0a",
+        "price_usd": 0.0000178714356,
+        "fdv_usd": 16925.7904603992,
+        "volume_h24_usd": 1334725.08433997,
+        "twitter": "airkatakana",
+        "websites": [
+          "https://x.com/airkatakana"
+        ]
+      },
+      "headline": "katakana flagged by trending scan: 24h volume is 144.3x the pool's liquidity.",
+      "anomaly_score": 45,
+      "evidence": [
+        "24h volume is 144.3x the pool's liquidity",
+        "pool is only 23.4 hours old but already traded $1.26M in 24h",
+        "liquidity $9.3k across top 5 pools",
+        "24h volume $1.33M",
+        "main pool 23.4 hours old on pumpswap",
+        "top wallet 29.0%, top 10 48.7%",
+        "sell share 56.7% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 23.4 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "high",
+          "text": "Only $9.3k of liquidity across top pools — exits can crash the price."
+        }
+      ],
+      "verdict": {
+        "level": "high",
+        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
+      },
+      "main_pool": {
+        "address": "9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv",
+        "dex": "pumpswap",
+        "created_at": "2026-12-17T21:33:15Z"
+      },
+      "published_at": "2026-12-18T20:56:22.955Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
@@ -293,6 +301,13 @@
     }
   ],
   "history": [
+    {
+      "started_at": "2026-12-18T20:56:18.708Z",
+      "finished_at": "2026-12-18T20:56:22.955Z",
+      "pools_scanned": 40,
+      "anomalies_found": 27,
+      "briefings_published": 5
+    },
     {
       "started_at": "2026-12-18T16:36:55.749Z",
       "finished_at": "2026-12-18T16:37:01.239Z",
