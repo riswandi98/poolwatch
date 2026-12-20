@@ -1,90 +1,87 @@
 {
   "run": {
-    "started_at": "2026-12-20T19:27:45.635Z",
-    "finished_at": "2026-12-20T19:27:50.338Z",
-    "pools_scanned": 39,
-    "anomalies_found": 29,
+    "started_at": "2026-12-20T22:42:05.155Z",
+    "finished_at": "2026-12-20T22:42:08.210Z",
+    "pools_scanned": 40,
+    "anomalies_found": 22,
     "briefings_published": 5
   },
   "log": [
     {
-      "at": "2026-12-20T19:27:45.635Z",
+      "at": "2026-12-20T22:42:05.155Z",
       "msg": "Run started. Scanning Solana pools on CoinGecko (trending + new)."
     },
     {
-      "at": "2026-12-20T19:27:46.061Z",
-      "msg": "Scanned 39 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
+      "at": "2026-12-20T22:42:05.578Z",
+      "msg": "Scanned 40 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
     },
     {
-      "at": "2026-12-20T19:27:46.062Z",
-      "msg": "29 pools passed the anomaly threshold. Investigating top 5."
+      "at": "2026-12-20T22:42:05.579Z",
+      "msg": "22 pools passed the anomaly threshold. Investigating top 5."
     },
     {
-      "at": "2026-12-20T19:27:47.102Z",
-      "msg": "Investigated LOLCOIN (6feQWtVc…): anomaly score 85, briefing published."
+      "at": "2026-12-20T22:42:06.064Z",
+      "msg": "Investigated KIN3TIQ (9r9r5KD6…): anomaly score 99, briefing published."
     },
     {
-      "at": "2026-12-20T19:27:48.056Z",
+      "at": "2026-12-20T22:42:06.620Z",
       "msg": "Investigated OSTR (5kgQQTnQ…): anomaly score 70, briefing published."
     },
     {
-      "at": "2026-12-20T19:27:48.819Z",
+      "at": "2026-12-20T22:42:07.139Z",
       "msg": "Investigated LAMPORT (D4CzGsZg…): anomaly score 50, briefing published."
     },
     {
-      "at": "2026-12-20T19:27:49.421Z",
-      "msg": "Investigated INSTAR (9pxxZhzP…): anomaly score 50, briefing published."
-    },
-    {
-      "at": "2026-12-20T19:27:50.338Z",
+      "at": "2026-12-20T22:42:07.733Z",
       "msg": "Investigated PEPEMAS (BWJoHnBQ…): anomaly score 50, briefing published."
     },
     {
-      "at": "2026-12-20T19:27:50.338Z",
-      "msg": "Run finished in 4.7s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
+      "at": "2026-12-20T22:42:08.210Z",
+      "msg": "Investigated NIKUMARU (3DhMm1CV…): anomaly score 45, briefing published."
+    },
+    {
+      "at": "2026-12-20T22:42:08.210Z",
+      "msg": "Run finished in 3.1s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
     }
   ],
   "briefings": [
     {
-      "id": "6feQWtVc-1797794867102",
+      "id": "9r9r5KD6-1797806526064",
       "token": {
-        "name": "Worlds First Memecoin",
-        "symbol": "LOLCOIN",
-        "address": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
-        "image": "https://assets.geckoterminal.com/wcvn6afvy3l9vx41ehd6q76sxnzm",
-        "price_usd": 0.0000233563612,
-        "fdv_usd": 22519.3406790349,
-        "volume_h24_usd": 946556.148821304,
-        "twitter": "Lolcoinetchy_/status/2134462726130774396",
+        "name": "Kin3tiq",
+        "symbol": "KIN3TIQ",
+        "address": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+        "image": "https://assets.geckoterminal.com/hq301qkbtytdq07fecwe5o1o5c1g",
+        "price_usd": 0.00009070200922,
+        "fdv_usd": 87980.9489421456,
+        "volume_h24_usd": 1010096.75193065,
+        "twitter": "kin3tiqai",
         "websites": [
-          "https://etchy.fun/rune/6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH"
+          "https://kin3tiq.network"
         ]
       },
-      "headline": "LOLCOIN flagged by trending scan: price moved +43.4% in 1h.",
-      "anomaly_score": 85,
+      "headline": "KIN3TIQ flagged by trending scan: price moved -28.7% in 1h.",
+      "anomaly_score": 99,
       "evidence": [
-        "price moved +43.4% in 1h",
-        "24h volume is 65.0x the pool's liquidity",
-        "pool is only 17.7 hours old but already traded $809.1k in 24h",
-        "liquidity $16.0k across top 5 pools",
-        "24h volume $946.6k",
-        "main pool 17.7 hours old on pumpswap",
-        "top wallet 32.6%, top 10 55.0%",
-        "sell share 41.3% of last 300 trades",
+        "price moved -28.7% in 1h",
+        "price moved +265.0% in 24h",
+        "24h volume is 38.0x the pool's liquidity",
+        "pool is only 8.8 hours old but already traded $734.8k in 24h",
+        "liquidity $22.3k across top 5 pools",
+        "24h volume $1.01M",
+        "main pool 8.8 hours old on raydium",
+        "top wallet 9.3%, top 10 28.3%",
+        "sell share 53.7% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "high",
-          "text": "Main pool is 17.7 hours old — most rug pulls happen in the first day."
+          "text": "Main pool is 8.8 hours old — most rug pulls happen in the first day."
         },
         {
           "level": "high",
-          "text": "Only $16.0k of liquidity across top pools — exits can crash the price."
-        },
-        {
-          "level": "high",
-          "text": "Biggest wallet holds 32.6% of supply (top 10: 55.0%)."
+          "text": "Only $22.3k of liquidity across top pools — exits can crash the price."
         }
       ],
       "verdict": {
@@ -92,94 +89,94 @@
         "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
       },
       "main_pool": {
-        "address": "BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U",
-        "dex": "pumpswap",
-        "created_at": "2026-12-20T01:43:10Z"
+        "address": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
+        "dex": "raydium",
+        "created_at": "2026-12-20T13:51:53Z"
       },
-      "published_at": "2026-12-20T19:27:47.102Z",
+      "published_at": "2026-12-20T22:42:06.064Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "5kgQQTnQ-1797794868056",
+      "id": "5kgQQTnQ-1797806526620",
       "token": {
         "name": "OSTR",
         "symbol": "OSTR",
         "address": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
         "image": "https://assets.geckoterminal.com/rptpgr3psx8h0uc80s93hp8qsmh1",
-        "price_usd": 0.0001317247551,
-        "fdv_usd": 130123.754754156,
-        "volume_h24_usd": 1656976.36664696,
+        "price_usd": 0.00009215015094,
+        "fdv_usd": 91030.1456345881,
+        "volume_h24_usd": 1720839.59964918,
         "twitter": "otc_reserve",
         "websites": [
           "https://ostr.cash"
         ]
       },
-      "headline": "OSTR flagged by trending scan: price moved +398.5% in 24h.",
+      "headline": "OSTR flagged by trending scan: price moved +260.3% in 24h.",
       "anomaly_score": 70,
       "evidence": [
-        "price moved +398.5% in 24h",
-        "24h volume is 59.5x the pool's liquidity",
-        "pool is only 20.7 hours old but already traded $1.49M in 24h",
-        "liquidity $27.7k across top 5 pools",
-        "24h volume $1.66M",
-        "main pool 20.7 hours old on pumpswap",
-        "top wallet 9.6%, top 10 28.9%",
-        "sell share 53.7% of last 300 trades",
+        "price moved +260.3% in 24h",
+        "24h volume is 73.9x the pool's liquidity",
+        "pool is only 23.9 hours old but already traded $1.56M in 24h",
+        "liquidity $23.3k across top 5 pools",
+        "24h volume $1.72M",
+        "main pool 23.9 hours old on pumpswap",
+        "top wallet 11.1%, top 10 32.4%",
+        "sell share 54.3% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "high",
-          "text": "Main pool is 20.7 hours old — most rug pulls happen in the first day."
+          "text": "Main pool is 23.9 hours old — most rug pulls happen in the first day."
         },
         {
-          "level": "med",
-          "text": "Thin liquidity: $27.7k across top pools."
+          "level": "high",
+          "text": "Only $23.3k of liquidity across top pools — exits can crash the price."
         }
       ],
       "verdict": {
-        "level": "med",
-        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
+        "level": "high",
+        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
       },
       "main_pool": {
         "address": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
         "dex": "pumpswap",
         "created_at": "2026-12-19T22:47:13Z"
       },
-      "published_at": "2026-12-20T19:27:48.056Z",
+      "published_at": "2026-12-20T22:42:06.620Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "D4CzGsZg-1797794868819",
+      "id": "D4CzGsZg-1797806527139",
       "token": {
         "name": "Lamport Robotics",
         "symbol": "LAMPORT",
         "address": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
         "image": "https://coin-images.coingecko.com/coins/images/102180733/large/1lu8errkhx7yszoa1h9w16e3zwyd.?1797753578",
-        "price_usd": 0.0009245487604,
-        "fdv_usd": 923212.652066089,
-        "volume_h24_usd": 3218522.32059614,
+        "price_usd": 0.000664716498,
+        "fdv_usd": 663755.602696978,
+        "volume_h24_usd": 2990778.88904331,
         "twitter": "LamportRobotics",
         "websites": [
           "https://lamportrobotics.com"
         ]
       },
-      "headline": "LAMPORT flagged by trending scan: price moved +332.0% in 24h.",
+      "headline": "LAMPORT flagged by trending scan: price moved +148.1% in 24h.",
       "anomaly_score": 50,
       "evidence": [
-        "price moved +332.0% in 24h",
-        "24h volume is 26.5x the pool's liquidity",
-        "liquidity $148.0k across top 5 pools",
-        "24h volume $3.22M",
-        "main pool 44 days old on raydium",
-        "top wallet 14.9%, top 10 38.8%",
-        "sell share 57.0% of last 300 trades",
+        "price moved +148.1% in 24h",
+        "24h volume is 26.3x the pool's liquidity",
+        "liquidity $140.5k across top 5 pools",
+        "24h volume $2.99M",
+        "main pool 45 days old on raydium",
+        "top wallet 14.9%, top 10 40.3%",
+        "sell share 49.5% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [],
@@ -192,83 +189,35 @@
         "dex": "raydium",
         "created_at": "2026-11-05T19:40:21Z"
       },
-      "published_at": "2026-12-20T19:27:48.819Z",
+      "published_at": "2026-12-20T22:42:07.139Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "9pxxZhzP-1797794869421",
-      "token": {
-        "name": "Instar",
-        "symbol": "INSTAR",
-        "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-        "image": "https://coin-images.coingecko.com/coins/images/102180734/large/7brzrh0hbglmczrdmutwmvlzk54a.?1797753752",
-        "price_usd": 0.001044620785,
-        "fdv_usd": 1018337.84770088,
-        "volume_h24_usd": 5813493.33803653,
-        "twitter": "instarbuilds",
-        "websites": [
-          "https://instar.lamportrobotics.com"
-        ]
-      },
-      "headline": "INSTAR flagged by trending scan: price moved +575.5% in 24h.",
-      "anomaly_score": 50,
-      "evidence": [
-        "price moved +575.5% in 24h",
-        "24h volume is 50.7x the pool's liquidity",
-        "liquidity $174.7k across top 5 pools",
-        "24h volume $5.81M",
-        "main pool 24.7 hours old on pumpswap",
-        "top wallet 3.9%, top 10 25.5%",
-        "sell share 51.2% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [
-        {
-          "level": "med",
-          "text": "Main pool is 24.7 hours old — still a young market."
-        }
-      ],
-      "verdict": {
-        "level": "low",
-        "text": "No major structural flags found in this pass. Price can still fall — this is data, not advice."
-      },
-      "main_pool": {
-        "address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
-        "dex": "pumpswap",
-        "created_at": "2026-12-19T18:47:45Z"
-      },
-      "published_at": "2026-12-20T19:27:49.421Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "BWJoHnBQ-1797794870338",
+      "id": "BWJoHnBQ-1797806527733",
       "token": {
         "name": "Pepe's Christmas",
         "symbol": "PEPEMAS",
         "address": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
         "image": "https://assets.geckoterminal.com/pf9zq0k2l2vn4r9fbmfbl7bta8ns",
-        "price_usd": 0.0005401576669,
-        "fdv_usd": 518995.905778811,
-        "volume_h24_usd": 853886.533095028,
+        "price_usd": 0.0005197227961,
+        "fdv_usd": 499361.612016901,
+        "volume_h24_usd": 881328.617507911,
         "twitter": "thepepebul",
         "websites": []
       },
-      "headline": "PEPEMAS flagged by trending scan: price moved +301.4% in 24h.",
+      "headline": "PEPEMAS flagged by trending scan: price moved +301.8% in 24h.",
       "anomaly_score": 50,
       "evidence": [
-        "price moved +301.4% in 24h",
-        "24h volume is 17.0x the pool's liquidity",
-        "liquidity $55.0k across top 5 pools",
-        "24h volume $853.9k",
+        "price moved +301.8% in 24h",
+        "24h volume is 18.0x the pool's liquidity",
+        "liquidity $53.4k across top 5 pools",
+        "24h volume $881.3k",
         "main pool 2 days old on pumpswap",
-        "top wallet 10.0%, top 10 48.6%",
-        "sell share 45.7% of last 300 trades",
+        "top wallet 10.0%, top 10 48.9%",
+        "sell share 45.8% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
@@ -278,7 +227,7 @@
         },
         {
           "level": "med",
-          "text": "Thin liquidity: $55.0k across top pools."
+          "text": "Thin liquidity: $53.4k across top pools."
         }
       ],
       "verdict": {
@@ -290,7 +239,59 @@
         "dex": "pumpswap",
         "created_at": "2026-12-18T14:15:41Z"
       },
-      "published_at": "2026-12-20T19:27:50.338Z",
+      "published_at": "2026-12-20T22:42:07.733Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "3DhMm1CV-1797806528210",
+      "token": {
+        "name": "にくまる",
+        "symbol": "NIKUMARU",
+        "address": "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump",
+        "image": "https://assets.geckoterminal.com/njhkk5qt4sa2cw4f9rti9ddpdss8",
+        "price_usd": 0.00003923987998,
+        "fdv_usd": 37909.0888699266,
+        "volume_h24_usd": 245134.763048738,
+        "twitter": "chad_degener/status/2134471642952929494",
+        "websites": [
+          "https://youtu.be/iv7kL864trg"
+        ]
+      },
+      "headline": "NIKUMARU flagged by trending scan: 24h volume is 18.8x the pool's liquidity.",
+      "anomaly_score": 45,
+      "evidence": [
+        "24h volume is 18.8x the pool's liquidity",
+        "pool is only 20.4 hours old but already traded $226.8k in 24h",
+        "liquidity $12.9k across top 3 pools",
+        "24h volume $245.1k",
+        "main pool 20.4 hours old on pumpswap",
+        "top wallet 17.1%, top 10 42.3%",
+        "sell share 44.5% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 20.4 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "high",
+          "text": "Only $12.9k of liquidity across top pools — exits can crash the price."
+        }
+      ],
+      "verdict": {
+        "level": "high",
+        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
+      },
+      "main_pool": {
+        "address": "6eMaUrWY1afBLtTy399MaKKLx9CfTKaESy8eZJwNxQZa",
+        "dex": "pumpswap",
+        "created_at": "2026-12-20T02:17:43Z"
+      },
+      "published_at": "2026-12-20T22:42:08.210Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
@@ -298,6 +299,13 @@
     }
   ],
   "history": [
+    {
+      "started_at": "2026-12-20T22:42:05.155Z",
+      "finished_at": "2026-12-20T22:42:08.210Z",
+      "pools_scanned": 40,
+      "anomalies_found": 22,
+      "briefings_published": 5
+    },
     {
       "started_at": "2026-12-20T19:27:45.635Z",
       "finished_at": "2026-12-20T19:27:50.338Z",
