@@ -1,87 +1,194 @@
 {
   "run": {
-    "started_at": "2027-01-01T19:28:28.752Z",
-    "finished_at": "2027-01-01T19:28:31.811Z",
-    "pools_scanned": 39,
-    "anomalies_found": 28,
+    "started_at": "2027-01-02T00:54:27.896Z",
+    "finished_at": "2027-01-02T00:54:31.053Z",
+    "pools_scanned": 37,
+    "anomalies_found": 27,
     "briefings_published": 5
   },
   "log": [
     {
-      "at": "2027-01-01T19:28:28.752Z",
+      "at": "2027-01-02T00:54:27.896Z",
       "msg": "Run started. Scanning Solana pools on CoinGecko (trending + new)."
     },
     {
-      "at": "2027-01-01T19:28:29.061Z",
-      "msg": "Scanned 39 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
+      "at": "2027-01-02T00:54:28.178Z",
+      "msg": "Scanned 37 unique token pools. Scoring anomalies (price velocity, volume/liquidity turnover, pool age, buy/sell imbalance)."
     },
     {
-      "at": "2027-01-01T19:28:29.062Z",
-      "msg": "28 pools passed the anomaly threshold. Investigating top 5."
+      "at": "2027-01-02T00:54:28.179Z",
+      "msg": "27 pools passed the anomaly threshold. Investigating top 5."
     },
     {
-      "at": "2027-01-01T19:28:29.519Z",
-      "msg": "Investigated SX3 (E4LGPw8A…): anomaly score 110, briefing published."
+      "at": "2027-01-02T00:54:28.754Z",
+      "msg": "Investigated FART (EHUK2zbK…): anomaly score 85, briefing published."
     },
     {
-      "at": "2027-01-01T19:28:30.385Z",
-      "msg": "Investigated Opium (AfAVzwz1…): anomaly score 110, briefing published."
+      "at": "2027-01-02T00:54:29.245Z",
+      "msg": "Investigated free (no8XwMvn…): anomaly score 77, briefing published."
     },
     {
-      "at": "2027-01-01T19:28:30.826Z",
-      "msg": "Investigated KINS (Tqj8yFma…): anomaly score 87, briefing published."
+      "at": "2027-01-02T00:54:29.942Z",
+      "msg": "Investigated SX3 (E4LGPw8A…): anomaly score 70, briefing published."
     },
     {
-      "at": "2027-01-01T19:28:31.287Z",
-      "msg": "Investigated SIR (9D1vMKCH…): anomaly score 85, briefing published."
-    },
-    {
-      "at": "2027-01-01T19:28:31.811Z",
+      "at": "2027-01-02T00:54:30.374Z",
       "msg": "Investigated MARGARET (2QdssqtH…): anomaly score 70, briefing published."
     },
     {
-      "at": "2027-01-01T19:28:31.811Z",
-      "msg": "Run finished in 3.1s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
+      "at": "2027-01-02T00:54:31.053Z",
+      "msg": "Investigated LM (H85jjTT6…): anomaly score 70, briefing published."
+    },
+    {
+      "at": "2027-01-02T00:54:31.053Z",
+      "msg": "Run finished in 3.2s. 5 briefings published. No trades placed — Poolwatch is read-only by design."
     }
   ],
   "briefings": [
     {
-      "id": "E4LGPw8A-1798831709519",
+      "id": "EHUK2zbK-1798851268754",
       "token": {
-        "name": "SX3protocol",
-        "symbol": "SX3",
-        "address": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
-        "image": "https://assets.geckoterminal.com/s3ftn7stfzl21oxzpnjkkqc87a31",
-        "price_usd": 0.0002063326316,
-        "fdv_usd": 204465.001413301,
-        "volume_h24_usd": 250803.314738383,
-        "twitter": "SX3Protocol",
-        "websites": [
-          "https://www.sx3protocol.com"
-        ]
+        "name": "self-replicating Fart",
+        "symbol": "FART",
+        "address": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+        "image": "https://assets.geckoterminal.com/7gpcbnjvfxcfgg5aund3xeaxq451",
+        "price_usd": 0.00003397721702,
+        "fdv_usd": 33977.217024518,
+        "volume_h24_usd": 2162950.07826315,
+        "twitter": null,
+        "websites": []
       },
-      "headline": "SX3 flagged by trending scan: price moved +40.9% in 1h.",
-      "anomaly_score": 110,
+      "headline": "FART flagged by trending scan: price moved +46.3% in 1h.",
+      "anomaly_score": 85,
       "evidence": [
-        "price moved +40.9% in 1h",
-        "price moved +640.0% in 24h",
-        "24h volume is 7.0x the pool's liquidity",
-        "pool is only 1.4 hours old but already traded $201.4k in 24h",
-        "liquidity $101.5k across top 5 pools",
-        "24h volume $250.8k",
-        "main pool 1.4 hours old on pumpswap",
-        "top wallet 50.4%, top 10 90.6%",
-        "sell share 49.3% of last 300 trades",
+        "price moved +46.3% in 1h",
+        "24h volume is 136.3x the pool's liquidity",
+        "pool is only 15.1 hours old but already traded $1.64M in 24h",
+        "liquidity $23.3k across top 5 pools",
+        "24h volume $2.16M",
+        "main pool 15.1 hours old on pumpswap",
+        "top wallet 19.6%, top 10 42.6%",
+        "sell share 55.3% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "high",
-          "text": "Main pool is 1.4 hours old — most rug pulls happen in the first day."
+          "text": "Main pool is 15.1 hours old — most rug pulls happen in the first day."
         },
         {
           "level": "high",
-          "text": "Biggest wallet holds 50.4% of supply (top 10: 90.6%)."
+          "text": "Only $23.3k of liquidity across top pools — exits can crash the price."
+        }
+      ],
+      "verdict": {
+        "level": "high",
+        "text": "High risk — multiple serious flags. Treat any position as money you can lose entirely."
+      },
+      "main_pool": {
+        "address": "7qLbSHWB7qfRVPxJBYffyg4EQ6QDhVqiY2XPQHpHq1Mj",
+        "dex": "pumpswap",
+        "created_at": "2027-01-01T09:49:12Z"
+      },
+      "published_at": "2027-01-02T00:54:28.754Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "no8XwMvn-1798851269245",
+      "token": {
+        "name": "the curse is lifted",
+        "symbol": "free",
+        "address": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+        "image": "https://assets.geckoterminal.com/zylav71ajy4m3c3w3q5ntu07nohx",
+        "price_usd": 0.00001981963639,
+        "fdv_usd": 19339.0593554221,
+        "volume_h24_usd": 4803095.60243131,
+        "twitter": "skisznnw/status/2138818517239533770",
+        "websites": [
+          "https://x.com/search?q=the+curse+is+lifted"
+        ]
+      },
+      "headline": "free flagged by trending scan: price moved -32.3% in 1h.",
+      "anomaly_score": 77,
+      "evidence": [
+        "price moved -32.3% in 1h",
+        "24h volume is 360.9x the pool's liquidity",
+        "pool is only 22.7 hours old but already traded $3.53M in 24h",
+        "liquidity $28.2k across top 5 pools",
+        "24h volume $4.80M",
+        "main pool 22.7 hours old on pumpswap",
+        "top wallet 26.6%, top 10 44.6%",
+        "sell share 58.3% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 22.7 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "med",
+          "text": "Thin liquidity: $28.2k across top pools."
+        }
+      ],
+      "verdict": {
+        "level": "med",
+        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
+      },
+      "main_pool": {
+        "address": "3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn",
+        "dex": "pumpswap",
+        "created_at": "2027-01-01T02:13:30Z"
+      },
+      "published_at": "2027-01-02T00:54:29.245Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "E4LGPw8A-1798851269942",
+      "token": {
+        "name": "SX3protocol",
+        "symbol": "SX3",
+        "address": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
+        "image": "https://assets.geckoterminal.com/s3ftn7stfzl21oxzpnjkkqc87a31",
+        "price_usd": 0.0001786525434,
+        "fdv_usd": 177035.460933675,
+        "volume_h24_usd": 504076.612453046,
+        "twitter": "SX3Protocol",
+        "websites": [
+          "https://www.sx3protocol.com"
+        ]
+      },
+      "headline": "SX3 flagged by trending scan: price moved +540.7% in 24h.",
+      "anomaly_score": 70,
+      "evidence": [
+        "price moved +540.7% in 24h",
+        "24h volume is 16.6x the pool's liquidity",
+        "pool is only 6.9 hours old but already traded $440.0k in 24h",
+        "liquidity $92.6k across top 5 pools",
+        "24h volume $504.1k",
+        "main pool 6.9 hours old on pumpswap",
+        "top wallet 50.4%, top 10 90.1%",
+        "sell share 51.0% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 6.9 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "med",
+          "text": "Thin liquidity: $92.6k across top pools."
+        },
+        {
+          "level": "high",
+          "text": "Biggest wallet holds 50.4% of supply (top 10: 90.1%)."
         }
       ],
       "verdict": {
@@ -93,195 +200,48 @@
         "dex": "pumpswap",
         "created_at": "2027-01-01T18:02:17Z"
       },
-      "published_at": "2027-01-01T19:28:29.519Z",
+      "published_at": "2027-01-02T00:54:29.942Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
       ]
     },
     {
-      "id": "AfAVzwz1-1798831710385",
-      "token": {
-        "name": "Opiumbird",
-        "symbol": "Opium",
-        "address": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
-        "image": "https://assets.geckoterminal.com/8ocilekh8i7px1ud5snda6x9l17j",
-        "price_usd": 0.0001504133215,
-        "fdv_usd": 148390.319521235,
-        "volume_h24_usd": 3993989.54337539,
-        "twitter": "pronouncenectar/status/2138961168735646100",
-        "websites": [
-          "https://www.youtube.com/watch?v=0QI0fanaUrI"
-        ]
-      },
-      "headline": "Opium flagged by trending scan: price moved -44.9% in 1h.",
-      "anomaly_score": 110,
-      "evidence": [
-        "price moved -44.9% in 1h",
-        "price moved +536.2% in 24h",
-        "24h volume is 103.4x the pool's liquidity",
-        "pool is only 7.9 hours old but already traded $2.93M in 24h",
-        "liquidity $52.1k across top 5 pools",
-        "24h volume $3.99M",
-        "main pool 7.9 hours old on pumpswap",
-        "top wallet 9.5%, top 10 33.5%",
-        "sell share 54.4% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [
-        {
-          "level": "high",
-          "text": "Main pool is 7.9 hours old — most rug pulls happen in the first day."
-        },
-        {
-          "level": "med",
-          "text": "Thin liquidity: $52.1k across top pools."
-        }
-      ],
-      "verdict": {
-        "level": "med",
-        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
-      },
-      "main_pool": {
-        "address": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
-        "dex": "pumpswap",
-        "created_at": "2027-01-01T11:32:49Z"
-      },
-      "published_at": "2027-01-01T19:28:30.385Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "Tqj8yFma-1798831710826",
-      "token": {
-        "name": "Kintara",
-        "symbol": "KINS",
-        "address": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
-        "image": "https://coin-images.coingecko.com/coins/images/102173474/large/fqh1kyqexcnpjt8420afe6bjhb00.?1779705768",
-        "price_usd": 0.002961695743,
-        "fdv_usd": 2934333.8990926,
-        "volume_h24_usd": 1361862.99580652,
-        "twitter": "PlayKintara",
-        "websites": [
-          "https://kintara.gg"
-        ]
-      },
-      "headline": "KINS flagged by trending scan: price moved +79.0% in 1h.",
-      "anomaly_score": 87,
-      "evidence": [
-        "price moved +79.0% in 1h",
-        "price moved +727.2% in 24h",
-        "24h volume is 5.5x the pool's liquidity",
-        "liquidity $308.3k across top 5 pools",
-        "24h volume $1.36M",
-        "main pool 224 days old on pumpswap",
-        "top wallet 3.8%, top 10 23.3%",
-        "sell share 53.2% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [],
-      "verdict": {
-        "level": "low",
-        "text": "No major structural flags found in this pass. Price can still fall — this is data, not advice."
-      },
-      "main_pool": {
-        "address": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
-        "dex": "pumpswap",
-        "created_at": "2026-05-22T17:47:24Z"
-      },
-      "published_at": "2027-01-01T19:28:30.826Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "9D1vMKCH-1798831711287",
-      "token": {
-        "name": "Self-Improving Replicator",
-        "symbol": "SIR",
-        "address": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-        "image": "https://assets.geckoterminal.com/6aztbwp8op1dgwr7pfdmg9n3s8zz",
-        "price_usd": 0.002072490154,
-        "fdv_usd": 1963824.26480038,
-        "volume_h24_usd": 3029327.82098443,
-        "twitter": "corpdevv/status/2138067170407895198",
-        "websites": [
-          "https://sir.computer"
-        ]
-      },
-      "headline": "SIR flagged by trending scan: price moved +34.6% in 1h.",
-      "anomaly_score": 85,
-      "evidence": [
-        "price moved +34.6% in 1h",
-        "price moved +420.8% in 24h",
-        "24h volume is 21.0x the pool's liquidity",
-        "liquidity $285.9k across top 5 pools",
-        "24h volume $3.03M",
-        "main pool 2 days old on pumpswap",
-        "top wallet 5.0%, top 10 26.2%",
-        "sell share 52.3% of last 300 trades",
-        "mint authority locked, freeze authority locked (Solana RPC)"
-      ],
-      "risk_flags": [
-        {
-          "level": "med",
-          "text": "Main pool is 2 days old — still a young market."
-        }
-      ],
-      "verdict": {
-        "level": "low",
-        "text": "No major structural flags found in this pass. Price can still fall — this is data, not advice."
-      },
-      "main_pool": {
-        "address": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
-        "dex": "pumpswap",
-        "created_at": "2026-12-30T00:28:11Z"
-      },
-      "published_at": "2027-01-01T19:28:31.287Z",
-      "sources": [
-        "CoinGecko onchain API (Solana)",
-        "Solana JSON-RPC getAccountInfo"
-      ]
-    },
-    {
-      "id": "2QdssqtH-1798831711811",
+      "id": "2QdssqtH-1798851270374",
       "token": {
         "name": "margaret",
         "symbol": "MARGARET",
         "address": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
         "image": "https://assets.geckoterminal.com/yeyzjz1q033tuokwxd13elql3u51",
-        "price_usd": 0.0001214074251,
-        "fdv_usd": 118245.843026128,
-        "volume_h24_usd": 2882406.7195264,
+        "price_usd": 0.00007614119779,
+        "fdv_usd": 74158.3977377322,
+        "volume_h24_usd": 3197304.62897341,
         "twitter": "sir_replicator/status/2138879230717186077",
         "websites": [
           "https://sir.computer/#/pad/2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump"
         ]
       },
-      "headline": "MARGARET flagged by trending scan: price moved +438.7% in 24h.",
+      "headline": "MARGARET flagged by trending scan: price moved +247.0% in 24h.",
       "anomaly_score": 70,
       "evidence": [
-        "price moved +438.7% in 24h",
-        "24h volume is 90.9x the pool's liquidity",
-        "pool is only 13.2 hours old but already traded $2.20M in 24h",
-        "liquidity $34.3k across top 5 pools",
-        "24h volume $2.88M",
-        "main pool 13.2 hours old on pumpswap",
-        "top wallet 10.9%, top 10 28.5%",
-        "sell share 34.3% of last 300 trades",
+        "price moved +247.0% in 24h",
+        "24h volume is 127.4x the pool's liquidity",
+        "pool is only 18.7 hours old but already traded $2.46M in 24h",
+        "liquidity $27.1k across top 5 pools",
+        "24h volume $3.20M",
+        "main pool 18.7 hours old on pumpswap",
+        "top wallet 13.8%, top 10 32.8%",
+        "sell share 39.0% of last 300 trades",
         "mint authority locked, freeze authority locked (Solana RPC)"
       ],
       "risk_flags": [
         {
           "level": "high",
-          "text": "Main pool is 13.2 hours old — most rug pulls happen in the first day."
+          "text": "Main pool is 18.7 hours old — most rug pulls happen in the first day."
         },
         {
           "level": "med",
-          "text": "Thin liquidity: $34.3k across top pools."
+          "text": "Thin liquidity: $27.1k across top pools."
         }
       ],
       "verdict": {
@@ -293,7 +253,60 @@
         "dex": "pumpswap",
         "created_at": "2027-01-01T06:15:08Z"
       },
-      "published_at": "2027-01-01T19:28:31.811Z",
+      "published_at": "2027-01-02T00:54:30.374Z",
+      "sources": [
+        "CoinGecko onchain API (Solana)",
+        "Solana JSON-RPC getAccountInfo"
+      ]
+    },
+    {
+      "id": "H85jjTT6-1798851271053",
+      "token": {
+        "name": "Large Meme",
+        "symbol": "LM",
+        "address": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+        "image": "https://assets.geckoterminal.com/epki6qaollvhcbs6hmhdpjvnq7zb",
+        "price_usd": 0.0003259930485,
+        "fdv_usd": 322310.89270448,
+        "volume_h24_usd": 6053892.96652937,
+        "twitter": "TheBlueprint99/status/2139056024250188076",
+        "websites": [
+          "https://sir.computer"
+        ]
+      },
+      "headline": "LM flagged by trending scan: price moved +1180.9% in 24h.",
+      "anomaly_score": 70,
+      "evidence": [
+        "price moved +1180.9% in 24h",
+        "24h volume is 107.3x the pool's liquidity",
+        "pool is only 7.1 hours old but already traded $4.34M in 24h",
+        "liquidity $82.8k across top 5 pools",
+        "24h volume $6.05M",
+        "main pool 7.1 hours old on pumpswap",
+        "top wallet 6.5%, top 10 23.3%",
+        "sell share 45.0% of last 300 trades",
+        "mint authority locked, freeze authority locked (Solana RPC)"
+      ],
+      "risk_flags": [
+        {
+          "level": "high",
+          "text": "Main pool is 7.1 hours old — most rug pulls happen in the first day."
+        },
+        {
+          "level": "med",
+          "text": "Thin liquidity: $82.8k across top pools."
+        }
+      ],
+      "verdict": {
+        "level": "med",
+        "text": "Caution — the move is real, but so are the flags below. Size accordingly."
+      },
+      "main_pool": {
+        "address": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+        "dex": "pumpswap",
+        "created_at": "2027-01-01T17:51:24Z"
+      },
+      "published_at": "2027-01-02T00:54:31.053Z",
       "sources": [
         "CoinGecko onchain API (Solana)",
         "Solana JSON-RPC getAccountInfo"
@@ -301,6 +314,13 @@
     }
   ],
   "history": [
+    {
+      "started_at": "2027-01-02T00:54:27.896Z",
+      "finished_at": "2027-01-02T00:54:31.053Z",
+      "pools_scanned": 37,
+      "anomalies_found": 27,
+      "briefings_published": 5
+    },
     {
       "started_at": "2027-01-01T19:28:28.752Z",
       "finished_at": "2027-01-01T19:28:31.811Z",
